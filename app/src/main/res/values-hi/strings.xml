@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">माइक टू स्पीकर प्रो</string>
+    <string name="header_title">माइक प्रो</string>
+    <string name="btn_recordings">रिकॉर्डिंग्स</string>
+    <string name="btn_mute">म्यूट</string>
+    <string name="btn_muted">म्यूट है</string>
+    <string name="status_ready">तैयार</string>
+    <string name="status_live">● लाइव • रिकॉर्डिंग</string>
+    <string name="label_input">इनपुट (माइक)</string>
+    <string name="label_output">आउटपुट (स्पीकर)</string>
+    <string name="label_mic_gain">माइक गेन (आवाज़)</string>
+    <string name="label_echo">इको / रिवर्ब इफ़ेक्ट</string>
+    <string name="label_echo_delay">इको डिले</string>
+    <string name="label_echo_level">इको लेवल</string>
+    <string name="label_noise_reduction">नॉइज़ रिडक्शन (शोर कम करें)</string>
+    <string name="noise_off">बंद</string>
+    <string name="noise_normal">सामान्य</string>
+    <string name="noise_strong">ज़्यादा</string>
+    <string name="label_feedback_guard">फ़ीडबैक गार्ड</string>
+    <string name="desc_feedback_guard">स्पीकर की तेज़ सीटी (whistle) कम करता है</string>
+    <string name="btn_start_mic">माइक चालू करें</string>
+    <string name="btn_stop_mic">माइक बंद करें</string>
+
+    <!-- Settings Strings (Hindi) -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="sec_app_behavior">ऐप व्यवहार</string>
+    <string name="pref_keep_awake">स्क्रीन चालू रखें</string>
+    <string name="pref_keep_awake_desc">केवल जब माइक लाइव हो</string>
+    <string name="pref_vibrate">बटन दबाने पर वाइब्रेट</string>
+    <string name="pref_vibrate_desc">स्टार्ट, स्टॉप और म्यूट पर वाइब्रेशन</string>
+    <string name="sec_appearance">दिखावट (Appearance)</string>
+    <string name="pref_language">भाषा (Language)</string>
+    <string name="pref_language_desc">ऐप की भाषा बदलें</string>
+    <string name="pref_theme">थीम (Theme)</string>
+    <string name="pref_theme_desc">लाइट, डार्क या सिस्टम थीम चुनें</string>
+    <string name="sec_privacy_about">प्राइवेसी और जानकारी</string>
+    <string name="pref_privacy">प्राइवेसी</string>
+    <string name="pref_privacy_desc">माइक ऑडियो कभी अपलोड नहीं होता</string>
+    <string name="pref_about">ऐप के बारे में</string>
+    <string name="pref_about_desc">वर्ज़न और ऐप की जानकारी</string>
+    <string name="private_card_title">पूरी तरह सुरक्षित (Private by design)</string>
+    <string name="private_card_desc">आपका माइक ऑडियो सीधे आपके फ़ोन पर प्रोसेस होता है और किसी भी सर्वर पर अपलोड नहीं होता। सभी रिकॉर्डिंग आपके फ़ोन में ही सुरक्षित रहती हैं।</string>
+</resources>

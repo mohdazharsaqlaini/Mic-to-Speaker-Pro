@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#D94E1F</color>
+    <color name="colorPrimaryDark">#F6F7F5</color>
+    <color name="colorAccent">#D94E1F</color>
+
+    <!-- Light Theme Semantic Colors -->
+    <color name="bg_dark">#F6F7F5</color>
+    <color name="card_dark">#FFFFFF</color>
+    <color name="card_stroke">#E2E4E1</color>
+    <color name="orange_primary">#D94E1F</color>
+    <color name="orange_dark">#B83D14</color>
+    <color name="orange_tint">#1FD94E1F</color>
+    <color name="green_live">#1E9E5A</color>
+    <color name="text_primary">#141615</color>
+    <color name="text_secondary">#686D6A</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
